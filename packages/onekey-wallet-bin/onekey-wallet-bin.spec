@@ -1,5 +1,5 @@
 Name:           onekey-wallet-bin
-Version:        6.7.0
+Version:        6.8.0
 Release:        1%{?dist}
 Summary:        Secure, open-source crypto wallet based on Electron (prebuilt AppImage)
 
@@ -125,6 +125,9 @@ fi
 /usr/share/icons/hicolor/512x512/apps/%{_name}.png
 
 %changelog
+* Wed Dec 02 2026 Olaf Wriggers <olaf@olwig.xyz> - 6.8.0-1
+- Update to v6.8.0
+
 * Sat Nov 14 2026 Olaf Wriggers <olaf@olwig.xyz> - 6.7.0-1
 - Update to v6.7.0
 
